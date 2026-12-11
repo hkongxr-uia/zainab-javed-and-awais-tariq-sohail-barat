@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zainab & Awais — 22nd December 2026</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Alex Brush & Pinyon Script (Copperplate Calligraphic Script), Cormorant Garamond, Cinzel & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Minimal Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tone.js for Subtle Ambient Chime -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paperIvory: '#faf3eb',
+                        warmStone: '#f2e6d8',
+                        burgundyDeep: '#1d0605',
+                        burgundyMid: '#571b19',
+                        champagneGold: '#e5c17b',
+                        goldMuted: '#9e7634',
+                        charcoalInk: '#260d0b',
+                        ashGray: '#6b4e4a',
+                    },
+                    fontFamily: {
+                        script: ['"Alex Brush"', '"Pinyon Script"', 'cursive'],
+                        display: ['"Cinzel"', 'serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #faf3eb;
+            color: #260d0b;
+            font-weight: 300;
+            overflow-x: hidden;
+        }
+
+        /* Refined Copperplate Calligraphic Script Flourish Tuning matching Reference Image */
+        .font-script {
+            font-family: 'Alex Brush', 'Pinyon Script', cursive;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            padding-left: 0.14em;
+            padding-right: 0.18em;
+        }
+
+        /* Requested Burgundy Red Gradient (#1d0605 -> #571b19 -> #1d0605) */
+        .burgundy-gradient {
+            background: linear-gradient(135deg, #1d0605 0%, #571b19 50%, #1d0605 100%);
+        }
+
+        /* Metallic Golden Gradient for Text & Accents */
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #bf953f 0%, #fcf6ba 35%, #b38728 65%, #fbf5b7 85%, #aa771c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: #e5c17b;
+        }
+
+        .gold-border-gradient {
+            border-image: linear-gradient(135deg, #bf953f, #fcf6ba, #aa771c) 1;
+        }
+
+        /* Shaded Venue Hero Banner tinted with Burgundy Red Gradient */
+        .hero-venue-backdrop {
+            background-color: #1d0605;
+            background-image:
+                linear-gradient(180deg, rgba(29, 6, 5, 0.86) 0%, rgba(87, 27, 25, 0.68) 50%, rgba(29, 6, 5, 0.94) 100%),
+                radial-gradient(circle at center, rgba(87, 27, 25, 0.28) 0%, rgba(29, 6, 5, 0.92) 100%),
+                url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RN3mx4L9-gIvQTj5xw6SQCCpTI337GnC4J_dCvZE9cLdFGKzayQQkRVG9fh2oJNt5fjx21NZIETNwWlvVuSAZTSlvMONeRd5wjufdKngnwRNUnohkKuNbcSaf4ZdSVfA5cyvf-NA=s1360-w1360-h1020-rw');
+            background-size: cover;
+            background-position: center 35%;
+            background-repeat: no-repeat;
+        }
+
+        /* Floating Gold Dust Specks */
+        .gold-dust {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            border-radius: 9999px;
+            background: #fcf6ba;
+            box-shadow: 0 0 8px rgba(252, 246, 186, 0.9);
+            opacity: 0.7;
+            pointer-events: none;
+            animation: floatDust 7s ease-in-out infinite;
+        }
+
+        @keyframes floatDust {
+            0%, 100% { transform: translateY(0px) scale(1); opacity: 0.35; }
+            50% { transform: translateY(-14px) scale(1.25); opacity: 0.9; }
+        }
+
+        /* Minimalist Hairline Borders on #faf3eb */
+        .hairline-card {
+            background: #fffcf8;
+            border: 1px solid rgba(191, 149, 63, 0.32);
+            position: relative;
+            overflow: visible;
+        }
+
+        /* Floating Opposite-Corner Floral Accents (Top-Right & Bottom-Left outside text area) */
+        .floral-floating-tr,
+        .floral-floating-bl {
+            position: absolute;
+            width: 78px;
+            height: 78px;
+            pointer-events: none;
+            z-index: 20;
+            opacity: 0.9;
+            filter: drop-shadow(0 4px 10px rgba(29, 6, 5, 0.12));
+            user-select: none;
+        }
+
+        .floral-floating-tr {
+            top: -22px;
+            right: -22px;
+        }
+
+        .floral-floating-bl {
+            bottom: -22px;
+            left: -22px;
+            transform: rotate(180deg);
+        }
+
+        @media (min-width: 640px) {
+            .floral-floating-tr,
+            .floral-floating-bl {
+                width: 92px;
+                height: 92px;
+            }
+            .floral-floating-tr {
+                top: -26px;
+                right: -26px;
+            }
+            .floral-floating-bl {
+                bottom: -26px;
+                left: -26px;
+            }
+        }
+
+        /* Rectangular Scratch Card Styling */
+        .scratch-rect-container {
+            position: relative;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: none;
+        }
+
+        #scratch-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 1rem;
+            cursor: grab;
+            z-index: 20;
+            transition: opacity 0.75s ease-out;
+        }
+
+        #scratch-canvas:active {
+            cursor: grabbing;
+        }
+
+        /* Subtle Reveal Transition */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-burgundyMid/20 selection:text-charcoalInk">
+
+    <!-- Minimal Welcome Curtain with Burgundy Gradient -->
+    <div id="welcome-curtain" class="fixed inset-0 z-50 burgundy-gradient text-paperIvory flex flex-col items-center justify-center px-6 text-center transition-all duration-1000 ease-in-out">
+        <div class="max-w-md w-full border border-champagneGold/40 rounded-2xl p-10 sm:p-14 bg-burgundyDeep/60 backdrop-blur-md shadow-2xl">
+            <p class="font-serif font-light gold-text-gradient text-2xl sm:text-3xl mb-3">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+            </p>
+            <p class="font-display text-xs uppercase tracking-[0.38em] text-paperIvory/80 mb-10 font-normal">
+                Wedding Invitation
+            </p>
+
+            <div class="flex flex-col items-center justify-center mb-3">
+                <h2 class="font-script text-5xl sm:text-6xl text-paperIvory leading-[1.1] py-0.5">
+                    Zainab
+                </h2>
+                <span class="font-script text-2xl sm:text-3xl gold-text-gradient leading-none my-1 select-none">
+                    &amp;
+                </span>
+                <h2 class="font-script text-5xl sm:text-6xl text-paperIvory leading-[1.1] py-0.5">
+                    Awais
+                </h2>
+            </div>
+            <p class="font-display text-xs tracking-[0.3em] uppercase text-champagneGold/90 font-normal mb-10">
+                The Barat Celebration
+            </p>
+
+            <button id="open-invitation-btn" class="px-9 py-3.5 rounded-full border border-champagneGold/80 text-champagneGold hover:bg-gradient-to-r hover:from-[#bf953f] hover:via-[#fcf6ba] hover:to-[#aa771c] hover:text-burgundyDeep font-display text-xs uppercase tracking-[0.3em] transition-all duration-500 cursor-pointer">
+                Enter Invitation
+            </button>
+        </div>
+    </div>
+
+    <!-- Minimal Translucent Top Bar -->
+    <nav class="fixed top-0 inset-x-0 z-30 bg-burgundyDeep/80 backdrop-blur-md border-b border-champagneGold/25 text-paperIvory">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#top" class="font-script text-2xl sm:text-3xl tracking-wider gold-text-gradient">
+                Z &amp; A
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 font-display text-xs uppercase tracking-[0.26em] text-paperIvory/85 font-normal">
+                <a href="#reveal-date" class="hover:text-champagneGold transition-colors">Date</a>
+                <a href="#couple" class="hover:text-champagneGold transition-colors">Couple</a>
+                <a href="#programme" class="hover:text-champagneGold transition-colors">Programme</a>
+                <a href="#venue" class="hover:text-champagneGold transition-colors">Venue</a>
+                <a href="#rsvp" class="hover:text-champagneGold transition-colors">RSVP</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <button id="download-ics-btn" class="text-xs font-display uppercase tracking-[0.22em] text-champagneGold hover:text-paperIvory transition-colors cursor-pointer">
+                    Save Date
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION MATCHING REFERENCE IMAGE LAYOUT & TYPOGRAPHY -->
+    <header id="top" class="hero-venue-backdrop relative min-h-screen flex flex-col items-center justify-between pt-24 pb-10 px-4 sm:px-8 text-center text-paperIvory overflow-hidden">
+        <!-- Fireworks Celebration Canvas Overlay -->
+        <canvas id="fireworks-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+        <!-- Subtle Ambient Gold Dust Specks -->
+        <span class="gold-dust top-[18%] left-[22%]" style="animation-delay: 0s;"></span>
+        <span class="gold-dust top-[35%] left-[18%]" style="animation-delay: 1.4s;"></span>
+        <span class="gold-dust top-[24%] right-[26%]" style="animation-delay: 2.2s;"></span>
+        <span class="gold-dust top-[55%] right-[20%]" style="animation-delay: 0.8s;"></span>
+        <span class="gold-dust bottom-[24%] left-[32%]" style="animation-delay: 3.1s;"></span>
+        <span class="gold-dust bottom-[20%] right-[22%]" style="animation-delay: 1.9s;"></span>
+
+        <div class="my-auto max-w-3xl w-full mx-auto flex flex-col items-center">
+            <!-- Bismillah & Translation -->
+            <div class="space-y-2.5 mb-5">
+                <p class="font-serif font-normal text-2xl sm:text-3xl gold-text-gradient">
+                    بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+                </p>
+                <p class="font-display text-[11px] sm:text-xs uppercase tracking-[0.34em] text-paperIvory/80 font-normal max-w-lg mx-auto leading-relaxed">
+                    In the name of Allah, the Most Gracious, the Most Merciful
+                </p>
+            </div>
+
+            <!-- Delicate Ornamental Gold Flourish Divider -->
+            <div class="flex items-center justify-center w-56 mb-7 opacity-90">
+                <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#bf953f] to-[#fcf6ba]"></div>
+                <svg class="w-8 h-4 mx-2 text-[#e5c17b]" viewBox="0 0 36 14" fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M2 7 C8 2, 13 12, 18 7 C23 2, 28 12, 34 7" />
+                    <circle cx="18" cy="7" r="1.5" fill="currentColor" />
+                </svg>
+                <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-[#bf953f] to-[#fcf6ba]"></div>
+            </div>
+
+            <!-- Subheading -->
+            <p class="font-display text-xs sm:text-sm uppercase tracking-[0.4em] gold-text-gradient font-normal mb-5">
+                Wedding Invitation
+            </p>
+
+            <!-- Calligraphic Script Couple Names with Small Centered & -->
+            <div class="flex flex-col items-center justify-center my-1">
+                <h1 class="font-script text-5xl sm:text-7xl md:text-[5.25rem] text-paperIvory leading-[1.15] py-0.5 drop-shadow-sm">
+                    Zainab Javed
+                </h1>
+                
+                <span class="font-script text-2xl sm:text-3xl gold-text-gradient leading-none my-1 select-none">
+                    &amp;
+                </span>
+
+                <h1 class="font-script text-5xl sm:text-7xl md:text-[5.25rem] text-paperIvory leading-[1.15] py-0.5 drop-shadow-sm">
+                    Awais Tariq Sohail
+                </h1>
+            </div>
+
+            <!-- Italic Serif Tagline -->
+            <p class="font-serif italic font-light text-lg sm:text-xl text-paperIvory/90 mt-5 mb-8 tracking-wide">
+                We invite you to celebrate this beautiful beginning with us
+            </p>
+
+            <!-- RECTANGULAR GOLD SCRATCH-TO-REVEAL DATE CARD -->
+            <div id="reveal-date" class="flex flex-col items-center w-full max-w-xs sm:max-w-sm">
+                <div class="scratch-rect-container w-full h-36 sm:h-40 rounded-2xl border border-[#d4af6a]/80 bg-burgundyDeep/70 backdrop-blur-sm flex items-center justify-center shadow-[0_0_35px_rgba(191,149,63,0.25)] px-6">
+                    <!-- Inner Large Date Layout -->
+                    <div class="flex flex-col items-center justify-center text-center leading-none">
+                        <span class="font-display text-xs sm:text-sm uppercase tracking-[0.38em] gold-text-gradient font-medium">
+                            TUESDAY &bull; DECEMBER
+                        </span>
+                        <span class="font-serif font-normal text-5xl sm:text-6xl text-paperIvory my-1.5 tracking-wide">
+                            22
+                        </span>
+                        <span class="font-display text-sm sm:text-base tracking-[0.42em] gold-text-gradient font-medium">
+                            2026
+                        </span>
+                    </div>
+
+                    <!-- Rectangular Gold Foil Scratch Layer -->
+                    <canvas id="scratch-canvas"></canvas>
+                </div>
+
+                <!-- Subtle Scratch Prompt / Instant Reveal -->
+                <div class="mt-3.5 flex flex-col items-center gap-1.5">
+                    <span id="scratch-instruction" class="font-display text-[11px] sm:text-xs uppercase tracking-[0.3em] gold-text-gradient font-normal">
+                        Scratch Card to Reveal Date
+                    </span>
+                    <button id="instant-reveal-btn" class="text-xs text-paperIvory/75 hover:text-champagneGold underline underline-offset-4 transition-colors cursor-pointer font-light">
+                        or tap to reveal
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Minimal SCROLL Indicator matching Reference Image -->
+        <a href="#couple" class="mt-8 flex flex-col items-center gap-1.5 text-paperIvory/75 hover:text-champagneGold transition-colors group">
+            <span class="font-display text-[11px] uppercase tracking-[0.4em] font-normal">Scroll</span>
+            <i class="fa-solid fa-chevron-down text-xs text-champagneGold group-hover:translate-y-0.5 transition-transform"></i>
+        </a>
+    </header>
+
+    <!-- CLEAN EDITORIAL COUPLE SECTION -->
+    <section id="couple" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="reveal text-center max-w-2xl mx-auto mb-20 space-y-4">
+            <span class="font-display text-xs sm:text-sm uppercase tracking-[0.38em] text-goldMuted font-medium">A Blessed Union</span>
+            <h2 class="font-serif font-light text-4xl sm:text-5xl text-charcoalInk">
+                The Bride &amp; Groom
+            </h2>
+            <p class="font-serif italic font-light text-xl sm:text-2xl text-ashGray leading-relaxed pt-2">
+                &ldquo;And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.&rdquo;
+            </p>
+            <p class="font-display text-xs uppercase tracking-[0.3em] text-goldMuted">
+                Surah Ar-Rum &bull; 30:21
+            </p>
+        </div>
+
+        <!-- Clean Split Grid: Portrait + Minimalist Couple Details -->
+        <div class="reveal grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+            <!-- Minimalist Portrait Frame -->
+            <div class="md:col-span-5">
+                <div class="p-3 bg-[#fffcf8] border border-champagneGold/45 rounded-2xl shadow-sm">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden bg-warmStone">
+                        <img
+                            src="https://i.pinimg.com/1200x/ee/c9/17/eec9173393fa9025f70c089123dd8a91.jpg"
+                            alt="Zainab & Awais"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x750/f2e6d8/260d0b?text=Zainab+%26+Awais';"
+                            class="w-full h-full object-cover object-center"
+                        >
+                    </div>
+                </div>
+            </div>
+
+            <!-- Minimalist Couple Cards -->
+            <div class="md:col-span-7 space-y-6">
+                <div class="hairline-card rounded-2xl p-8 sm:p-10">
+                    <div class="relative z-10 max-w-md">
+                        <span class="font-display text-xs uppercase tracking-[0.32em] text-goldMuted font-medium">The Bride</span>
+                        <h3 class="font-script text-4xl sm:text-5xl text-burgundyMid leading-[1.25] mt-2">
+                            Zainab Javed
+                        </h3>
+                        <p class="font-serif italic text-xl text-ashGray mt-1">
+                            Daughter of Mr. &amp; Mrs. Javed
+                        </p>
+                        <p class="text-base text-charcoalInk/85 font-light leading-relaxed mt-4">
+                            Stepping into a new chapter of grace and companionship, surrounded by the warmth, prayers, and blessings of her beloved family.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hairline-card rounded-2xl p-8 sm:p-10">
+                    <div class="relative z-10 max-w-md">
+                        <span class="font-display text-xs uppercase tracking-[0.32em] text-goldMuted font-medium">The Groom</span>
+                        <h3 class="font-script text-4xl sm:text-5xl text-burgundyMid leading-[1.25] mt-2">
+                            Awais Tariq Sohail
+                        </h3>
+                        <p class="font-serif italic text-xl text-ashGray mt-1">
+                            Son of Mr. &amp; Mrs. Tariq Sohail
+                        </p>
+                        <p class="text-base text-charcoalInk/85 font-light leading-relaxed mt-4">
+                            Arriving with the Barat procession to celebrate a sacred bond built on mutual respect, kindness, and lifelong devotion.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MINIMALIST COUNTDOWN & BARAT PROGRAMME -->
+    <section id="programme" class="py-24 px-6 bg-warmStone/70 border-y border-champagneGold/30">
+        <div class="max-w-4xl mx-auto">
+            <!-- Countdown Row -->
+            <div class="reveal text-center mb-20">
+                <span class="font-display text-xs sm:text-sm uppercase tracking-[0.38em] text-goldMuted font-medium">Counting The Moments</span>
+                <h2 class="font-serif font-light text-4xl sm:text-5xl text-charcoalInk mt-2 mb-10">
+                    The Barat Celebration
+                </h2>
+
+                <div class="grid grid-cols-4 gap-3 sm:gap-6 max-w-xl mx-auto">
+                    <div class="hairline-card rounded-xl py-5 px-2">
+                        <div id="cd-days" class="relative z-10 font-serif font-light text-3xl sm:text-5xl text-burgundyMid">00</div>
+                        <div class="relative z-10 font-display text-[11px] uppercase tracking-[0.22em] text-ashGray mt-1">Days</div>
+                    </div>
+                    <div class="hairline-card rounded-xl py-5 px-2">
+                        <div id="cd-hours" class="relative z-10 font-serif font-light text-3xl sm:text-5xl text-burgundyMid">00</div>
+                        <div class="relative z-10 font-display text-[11px] uppercase tracking-[0.22em] text-ashGray mt-1">Hours</div>
+                    </div>
+                    <div class="hairline-card rounded-xl py-5 px-2">
+                        <div id="cd-minutes" class="relative z-10 font-serif font-light text-3xl sm:text-5xl text-burgundyMid">00</div>
+                        <div class="relative z-10 font-display text-[11px] uppercase tracking-[0.22em] text-ashGray mt-1">Mins</div>
+                    </div>
+                    <div class="hairline-card rounded-xl py-5 px-2">
+                        <div id="cd-seconds" class="relative z-10 font-serif font-light text-3xl sm:text-5xl text-burgundyMid">00</div>
+                        <div class="relative z-10 font-display text-[11px] uppercase tracking-[0.22em] text-ashGray mt-1">Secs</div>
+                    </div>
+                </div>
+
+                <p id="countdown-status" class="font-serif italic font-light text-xl text-ashGray mt-6">
+                    22nd Barat, December 2026
+                </p>
+            </div>
+
+            <!-- Clean Horizontal Schedule List -->
+            <div class="reveal hairline-card rounded-2xl p-8 sm:p-12">
+                <div class="relative z-10">
+                    <div class="text-center mb-8">
+                        <span class="font-display text-xs sm:text-sm uppercase tracking-[0.34em] text-goldMuted font-medium">Evening Itinerary</span>
+                        <h3 class="font-serif font-light text-3xl sm:text-4xl text-charcoalInk mt-1">Order of Events</h3>
+                    </div>
+
+                    <div class="divide-y divide-champagneGold/25 max-w-2xl mx-auto">
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="font-serif text-xl sm:text-2xl text-charcoalInk">Guest Arrival &amp; Welcome</p>
+                                <p class="text-sm text-ashGray font-light">Refreshments &amp; floral reception</p>
+                            </div>
+                            <span class="font-display text-sm sm:text-base text-goldMuted shrink-0">07:00 PM</span>
+                        </div>
+
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="font-serif text-xl sm:text-2xl text-charcoalInk">Grand Barat Procession</p>
+                                <p class="text-sm text-ashGray font-light">Arrival of Awais Tariq Sohail &amp; family</p>
+                            </div>
+                            <span class="font-display text-sm sm:text-base text-goldMuted shrink-0">08:00 PM</span>
+                        </div>
+
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="font-serif text-xl sm:text-2xl text-charcoalInk">Nikah Ceremony &amp; Dua</p>
+                                <p class="text-sm text-ashGray font-light">Sacred vows &amp; family prayers</p>
+                            </div>
+                            <span class="font-display text-sm sm:text-base text-goldMuted shrink-0">08:45 PM</span>
+                        </div>
+
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="font-serif text-xl sm:text-2xl text-charcoalInk">Wedding Banquet Dinner</p>
+                                <p class="text-sm text-ashGray font-light">Traditional Pakistani festive dinner</p>
+                            </div>
+                            <span class="font-display text-sm sm:text-base text-goldMuted shrink-0">09:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLEAN VENUE & GOOGLE MAPS SECTION -->
+    <section id="venue" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="reveal text-center mb-12 space-y-2">
+            <span class="font-display text-xs sm:text-sm uppercase tracking-[0.38em] text-goldMuted font-medium">Location</span>
+            <h2 class="font-serif font-light text-4xl sm:text-5xl text-charcoalInk">
+                The Barat Venue
+            </h2>
+            <p class="font-serif italic text-xl sm:text-2xl text-ashGray">
+                Mughal-e-Azam Banquet &bull; Pinned Navigation
+            </p>
+        </div>
+
+        <div class="reveal hairline-card rounded-2xl overflow-hidden shadow-sm">
+            <!-- Burgundy-Shaded Venue Preview Strip -->
+            <div class="relative h-56 sm:h-64 bg-burgundyDeep overflow-hidden">
+                <img
+                    src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RN3mx4L9-gIvQTj5xw6SQCCpTI337GnC4J_dCvZE9cLdFGKzayQQkRVG9fh2oJNt5fjx21NZIETNwWlvVuSAZTSlvMONeRd5wjufdKngnwRNUnohkKuNbcSaf4ZdSVfA5cyvf-NA=s1360-w1360-h1020-rw"
+                    alt="Mughal-e-Azam Banquet Venue"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1000x400/1d0605/e5c17b?text=Mughal-e-Azam+Banquet+Venue';"
+                    class="w-full h-full object-cover object-center opacity-45"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-[#1d0605] via-[#571b19]/55 to-[#1d0605]/55 flex flex-col justify-end p-6 sm:p-8 text-paperIvory">
+                    <span class="font-display text-xs sm:text-sm uppercase tracking-[0.32em] gold-text-gradient">Tuesday, 22nd December 2026</span>
+                    <h3 class="font-serif font-light text-2xl sm:text-3xl mt-1">Barat Ceremony Venue</h3>
+                </div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="relative p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="relative z-10 text-center sm:text-left space-y-1">
+                    <p class="font-serif text-xl sm:text-2xl text-charcoalInk">Google Maps Pin</p>
+                    <p class="text-sm text-ashGray font-light">Tap below for turn-by-turn directions to the entrance</p>
+                </div>
+
+                <div class="relative z-10 flex flex-wrap items-center justify-center gap-3">
+                    <a href="https://maps.app.goo.gl/zhLRmjY8MstViVLp9" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full burgundy-gradient text-paperIvory hover:opacity-95 border border-champagneGold/40 font-display text-xs uppercase tracking-[0.22em] transition-all flex items-center gap-2 shadow-sm">
+                        <i class="fa-solid fa-location-dot text-champagneGold"></i>
+                        <span>Open Google Maps</span>
+                    </a>
+
+                    <button id="copy-location-btn" class="px-5 py-3 rounded-full border border-champagneGold/60 text-charcoalInk hover:bg-warmStone font-display text-xs uppercase tracking-[0.22em] transition-colors cursor-pointer">
+                        Copy Link
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MINIMALIST RSVP & BLESSINGS SECTION -->
+    <section id="rsvp" class="py-24 px-6 bg-warmStone/70 border-t border-champagneGold/30">
+        <div class="max-w-4xl mx-auto">
+            <div class="reveal text-center mb-14 space-y-2">
+                <span class="font-display text-xs sm:text-sm uppercase tracking-[0.38em] text-goldMuted font-medium">Looking Forward To Seeing You</span>
+                <h2 class="font-script text-5xl sm:text-6xl text-burgundyMid leading-[1.2] py-1">
+                    RSVP
+                </h2>
+                <p class="font-serif italic text-xl sm:text-2xl text-ashGray">
+                    Please confirm your attendance with
+                </p>
+                <div class="flex items-center justify-center w-44 mx-auto pt-2 opacity-85">
+                    <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#bf953f] to-[#9e7634]"></div>
+                    <span class="w-1.5 h-1.5 rounded-full bg-goldMuted mx-2"></span>
+                    <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-[#bf953f] to-[#9e7634]"></div>
+                </div>
+            </div>
+
+            <!-- Clean Side-by-Side Contact Cards -->
+            <div class="reveal grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <!-- Contact 1: Javed Iqbal Awan -->
+                <div class="hairline-card rounded-2xl p-8 text-center shadow-sm flex flex-col justify-between">
+                    <div class="relative z-10">
+                        <h3 class="font-script text-4xl sm:text-[2.65rem] text-burgundyMid leading-[1.28] py-0.5">
+                            Javed Iqbal Awan
+                        </h3>
+                        <p class="font-display text-base tracking-[0.2em] text-charcoalInk mt-2 mb-6">
+                            0322-4152447
+                        </p>
+                    </div>
+                    <div class="relative z-10 grid grid-cols-2 gap-3">
+                        <a href="tel:+923224152447" class="py-2.5 px-3 rounded-xl border border-champagneGold/60 bg-paperIvory/90 hover:bg-warmStone text-charcoalInk font-display text-xs uppercase tracking-[0.18em] transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-phone text-goldMuted text-xs"></i>
+                            <span>Call</span>
+                        </a>
+                        <a href="https://wa.me/923224152447?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20confirm%20my%20attendance%20for%20Zainab%20%26%20Awais%27s%20Barat%20on%2022nd%20December%202026." target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl border border-champagneGold/60 bg-paperIvory/90 hover:bg-warmStone text-charcoalInk font-display text-xs uppercase tracking-[0.18em] transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-goldMuted text-sm"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact 2: Tanveer Hussain -->
+                <div class="hairline-card rounded-2xl p-8 text-center shadow-sm flex flex-col justify-between">
+                    <div class="relative z-10">
+                        <h3 class="font-script text-4xl sm:text-[2.65rem] text-burgundyMid leading-[1.28] py-0.5">
+                            Tanveer Hussain
+                        </h3>
+                        <p class="font-display text-base tracking-[0.2em] text-charcoalInk mt-2 mb-6">
+                            0303-4031765
+                        </p>
+                    </div>
+                    <div class="relative z-10 grid grid-cols-2 gap-3">
+                        <a href="tel:+923034031765" class="py-2.5 px-3 rounded-xl border border-champagneGold/60 bg-paperIvory/90 hover:bg-warmStone text-charcoalInk font-display text-xs uppercase tracking-[0.18em] transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-phone text-goldMuted text-xs"></i>
+                            <span>Call</span>
+                        </a>
+                        <a href="https://wa.me/923034031765?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20confirm%20my%20attendance%20for%20Zainab%20%26%20Awais%27s%20Barat%20on%2022nd%20December%202026." target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl border border-champagneGold/60 bg-paperIvory/90 hover:bg-warmStone text-charcoalInk font-display text-xs uppercase tracking-[0.18em] transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-goldMuted text-sm"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer with Burgundy Gradient -->
+    <footer class="py-16 px-6 text-center burgundy-gradient text-paperIvory border-t border-champagneGold/25">
+        <p class="font-script text-4xl sm:text-5xl gold-text-gradient leading-[1.25] py-1 mb-3">
+            Zainab &amp; Awais
+        </p>
+        <p class="font-display text-xs uppercase tracking-[0.38em] text-paperIvory/80 font-normal">
+            22nd Barat &bull; December 2026
+        </p>
+    </footer>
+
+    <!-- Minimal Floating Toast -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-full burgundy-gradient border border-champagneGold/50 text-paperIvory text-sm tracking-wider shadow-xl opacity-0 pointer-events-none transition-all duration-300">
+        <span id="toast-message"></span>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Minimal Toast Helper
+            const toastEl = document.getElementById('toast');
+            const toastMsgEl = document.getElementById('toast-message');
+            let toastTimer = null;
+
+            function showToast(msg) {
+                if (!toastEl || !toastMsgEl) return;
+                toastMsgEl.textContent = msg;
+                toastEl.classList.remove('opacity-0', 'pointer-events-none');
+                toastEl.classList.add('opacity-100');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toastEl.classList.add('opacity-0', 'pointer-events-none');
+                    toastEl.classList.remove('opacity-100');
+                }, 3200);
+            }
+
+            // 2. Fireworks Celebration Engine & Sound Effects (Tone.js)
+            const fwCanvas = document.getElementById('fireworks-canvas');
+            const fwCtx = fwCanvas.getContext('2d');
+            let fwParticles = [];
+            let fwRockets = [];
+            let fwAnimating = false;
+            let fwSoundCooldown = 0;
+
+            function resizeFireworksCanvas() {
+                if (!fwCanvas) return;
+                fwCanvas.width = window.innerWidth;
+                fwCanvas.height = window.innerHeight;
+            }
+            resizeFireworksCanvas();
+            window.addEventListener('resize', resizeFireworksCanvas);
+
+            let fwBurstSynth = null;
+            let fwCrackleNoise = null;
+            let fwWhooshSynth = null;
+
+            async function initFireworkAudio() {
+                try {
+                    if (typeof Tone === 'undefined') return;
+                    await Tone.start();
+
+                    if (!fwBurstSynth) {
+                        fwBurstSynth = new Tone.MembraneSynth({
+                            pitchDecay: 0.08,
+                            octaves: 4,
+                            oscillator: { type: 'sine' },
+                            envelope: { attack: 0.005, decay: 0.45, sustain: 0, release: 0.3 },
+                            volume: -6
+                        }).toDestination();
+                    }
+
+                    if (!fwCrackleNoise) {
+                        const filter = new Tone.Filter(2400, 'bandpass').toDestination();
+                        fwCrackleNoise = new Tone.NoiseSynth({
+                            noise: { type: 'white' },
+                            envelope: { attack: 0.005, decay: 0.35, sustain: 0, release: 0.2 },
+                            volume: -12
+                        }).connect(filter);
+                    }
+
+                    if (!fwWhooshSynth) {
+                        const hpFilter = new Tone.Filter(800, 'highpass').toDestination();
+                        fwWhooshSynth = new Tone.NoiseSynth({
+                            noise: { type: 'pink' },
+                            envelope: { attack: 0.05, decay: 0.3, sustain: 0, release: 0.1 },
+                            volume: -18
+                        }).connect(hpFilter);
+                    }
+                } catch (e) {}
+            }
+
+            function playFireworkExplosionSound() {
+                try {
+                    if (typeof Tone === 'undefined' || !fwBurstSynth || !fwCrackleNoise) return;
+                    const now = Tone.now();
+                    if (now - fwSoundCooldown < 0.15) return;
+                    fwSoundCooldown = now;
+
+                    fwBurstSynth.triggerAttackRelease('C1', '8n', now);
+                    fwCrackleNoise.triggerAttackRelease('8n', now + 0.03);
+                } catch (e) {}
+            }
+
+            function playFireworkLaunchSound() {
+                try {
+                    if (typeof Tone === 'undefined' || !fwWhooshSynth) return;
+                    fwWhooshSynth.triggerAttackRelease('8n', Tone.now());
+                } catch (e) {}
+            }
+
+            const fwColors = ['#fcf6ba', '#e5c17b', '#ffd700', '#ff9e7d', '#ffffff', '#f5b041', '#ff6b6b'];
+
+            function createFireworkBurst(x, y) {
+                playFireworkExplosionSound();
+                const particleCount = 65;
+                const baseColor = fwColors[Math.floor(Math.random() * fwColors.length)];
+
+                for (let i = 0; i < particleCount; i++) {
+                    const angle = (Math.PI * 2 * i) / particleCount + (Math.random() - 0.5) * 0.2;
+                    const speed = 1.8 + Math.random() * 5.2;
+                    fwParticles.push({
+                        x,
+                        y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        alpha: 1,
+                        decay: 0.012 + Math.random() * 0.014,
+                        color: Math.random() > 0.3 ? baseColor : fwColors[Math.floor(Math.random() * fwColors.length)],
+                        size: 1.5 + Math.random() * 2.2,
+                        trail: []
+                    });
+                }
+            }
+
+            function launchRocket(targetX, targetY) {
+                playFireworkLaunchSound();
+                const startX = targetX + (Math.random() - 0.5) * 140;
+                const startY = fwCanvas.height;
+                const frames = 28 + Math.floor(Math.random() * 12);
+                fwRockets.push({
+                    x: startX,
+                    y: startY,
+                    vx: (targetX - startX) / frames,
+                    vy: (targetY - startY) / frames,
+                    framesLeft: frames,
+                    color: '#fcf6ba'
+                });
+            }
+
+            function animateFireworks() {
+                if (!fwAnimating) return;
+                fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+
+                for (let i = fwRockets.length - 1; i >= 0; i--) {
+                    const r = fwRockets[i];
+                    r.x += r.vx;
+                    r.y += r.vy;
+                    r.framesLeft--;
+
+                    fwCtx.save();
+                    fwCtx.beginPath();
+                    fwCtx.arc(r.x, r.y, 2.5, 0, Math.PI * 2);
+                    fwCtx.fillStyle = r.color;
+                    fwCtx.shadowBlur = 10;
+                    fwCtx.shadowColor = '#e5c17b';
+                    fwCtx.fill();
+                    fwCtx.restore();
+
+                    if (r.framesLeft <= 0) {
+                        createFireworkBurst(r.x, r.y);
+                        fwRockets.splice(i, 1);
+                    }
+                }
+
+                for (let i = fwParticles.length - 1; i >= 0; i--) {
+                    const p = fwParticles[i];
+                    p.trail.push({ x: p.x, y: p.y });
+                    if (p.trail.length > 5) p.trail.shift();
+
+                    p.vx *= 0.97;
+                    p.vy *= 0.97;
+                    p.vy += 0.065; // subtle gravity
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.alpha -= p.decay;
+
+                    if (p.alpha <= 0) {
+                        fwParticles.splice(i, 1);
+                        continue;
+                    }
+
+                    fwCtx.save();
+                    fwCtx.globalAlpha = Math.max(0, p.alpha);
+                    if (p.trail.length > 1) {
+                        fwCtx.beginPath();
+                        fwCtx.moveTo(p.trail[0].x, p.trail[0].y);
+                        for (let t = 1; t < p.trail.length; t++) {
+                            fwCtx.lineTo(p.trail[t].x, p.trail[t].y);
+                        }
+                        fwCtx.strokeStyle = p.color;
+                        fwCtx.lineWidth = p.size * 0.8;
+                        fwCtx.stroke();
+                    }
+
+                    fwCtx.beginPath();
+                    fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    fwCtx.fillStyle = p.color;
+                    fwCtx.shadowBlur = 8;
+                    fwCtx.shadowColor = p.color;
+                    fwCtx.fill();
+                    fwCtx.restore();
+                }
+
+                if (fwRockets.length > 0 || fwParticles.length > 0) {
+                    requestAnimationFrame(animateFireworks);
+                } else {
+                    fwAnimating = false;
+                    fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+                }
+            }
+
+            async function triggerFireworksShow() {
+                await initFireworkAudio();
+                resizeFireworksCanvas();
+
+                if (!fwAnimating) {
+                    fwAnimating = true;
+                    requestAnimationFrame(animateFireworks);
+                }
+
+                const w = fwCanvas.width;
+                const h = fwCanvas.height;
+                const bursts = [
+                    { delay: 0, x: w * 0.5, y: h * 0.28 },
+                    { delay: 280, x: w * 0.26, y: h * 0.34 },
+                    { delay: 520, x: w * 0.74, y: h * 0.32 },
+                    { delay: 850, x: w * 0.38, y: h * 0.22 },
+                    { delay: 1150, x: w * 0.62, y: h * 0.24 },
+                    { delay: 1500, x: w * 0.5, y: h * 0.2 }
+                ];
+
+                bursts.forEach(b => {
+                    setTimeout(() => {
+                        if (!fwAnimating) {
+                            fwAnimating = true;
+                            requestAnimationFrame(animateFireworks);
+                        }
+                        launchRocket(b.x, b.y);
+                    }, b.delay);
+                });
+            }
+
+            // 3. Welcome Curtain Open Handler
+            const welcomeCurtain = document.getElementById('welcome-curtain');
+            const openInvitationBtn = document.getElementById('open-invitation-btn');
+            if (openInvitationBtn && welcomeCurtain) {
+                openInvitationBtn.addEventListener('click', () => {
+                    welcomeCurtain.classList.add('opacity-0', 'pointer-events-none');
+                    setTimeout(() => {
+                        welcomeCurtain.style.display = 'none';
+                        initScratchCard();
+                    }, 1000);
+                });
+            }
+
+            // 4. Rectangular Scratch-to-Reveal Date Card
+            const scratchCanvas = document.getElementById('scratch-canvas');
+            const sCtx = scratchCanvas.getContext('2d', { willReadFrequently: true });
+            const scratchInstruction = document.getElementById('scratch-instruction');
+            const instantRevealBtn = document.getElementById('instant-reveal-btn');
+            const countdownStatus = document.getElementById('countdown-status');
+
+            let isDrawing = false;
+            let isDateRevealed = false;
+
+            function drawRoundedRectPath(ctx, x, y, width, height, radius) {
+                ctx.beginPath();
+                ctx.moveTo(x + radius, y);
+                ctx.lineTo(x + width - radius, y);
+                ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+                ctx.lineTo(x + width, y + height - radius);
+                ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+                ctx.lineTo(x + radius, y + height);
+                ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+                ctx.lineTo(x, y + radius);
+                ctx.quadraticCurveTo(x, y, x + radius, y);
+                ctx.closePath();
+            }
+
+            function initScratchCard() {
+                if (isDateRevealed) return;
+                const rect = scratchCanvas.parentElement.getBoundingClientRect();
+                if (rect.width === 0 || rect.height === 0) return;
+
+                scratchCanvas.width = rect.width;
+                scratchCanvas.height = rect.height;
+
+                const w = scratchCanvas.width;
+                const h = scratchCanvas.height;
+                const cx = w / 2;
+                const cy = h / 2;
+
+                sCtx.save();
+                drawRoundedRectPath(sCtx, 0, 0, w, h, 16);
+                sCtx.clip();
+
+                const grad = sCtx.createLinearGradient(0, 0, w, h);
+                grad.addColorStop(0, '#bf953f');
+                grad.addColorStop(0.35, '#fcf6ba');
+                grad.addColorStop(0.65, '#b38728');
+                grad.addColorStop(1, '#aa771c');
+
+                sCtx.globalCompositeOperation = 'source-over';
+                sCtx.fillStyle = grad;
+                sCtx.fillRect(0, 0, w, h);
+
+                sCtx.strokeStyle = 'rgba(29, 6, 5, 0.45)';
+                sCtx.lineWidth = 1.2;
+                drawRoundedRectPath(sCtx, 7, 7, w - 14, h - 14, 11);
+                sCtx.stroke();
+
+                sCtx.fillStyle = '#1d0605';
+                sCtx.font = '600 12px "Cinzel", serif';
+                sCtx.textAlign = 'center';
+                sCtx.textBaseline = 'middle';
+                sCtx.fillText('SCRATCH TO REVEAL', cx, cy - 8);
+                sCtx.font = '500 11px "Cinzel", serif';
+                sCtx.fillText('THE WEDDING DATE', cx, cy + 10);
+                sCtx.restore();
+            }
+
+            function getPointerPos(e) {
+                const rect = scratchCanvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                return { x: clientX - rect.left, y: clientY - rect.top };
+            }
+
+            function scratchAt(x, y) {
+                if (isDateRevealed) return;
+                sCtx.globalCompositeOperation = 'destination-out';
+                sCtx.beginPath();
+                sCtx.arc(x, y, 24, 0, Math.PI * 2);
+                sCtx.fill();
+                checkScratchProgress();
+            }
+
+            let checkThrottle = 0;
+            function checkScratchProgress() {
+                checkThrottle++;
+                if (checkThrottle % 5 !== 0) return;
+
+                const imageData = sCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height);
+                const pixels = imageData.data;
+                let transparentPixels = 0;
+                const totalSampled = pixels.length / 16;
+
+                for (let i = 3; i < pixels.length; i += 16) {
+                    if (pixels[i] === 0) transparentPixels++;
+                }
+
+                const percent = Math.round((transparentPixels / totalSampled) * 100);
+                if (percent > 5 && percent < 38) {
+                    scratchInstruction.textContent = `Revealed ${percent}% — keep scratching`;
+                }
+                if (percent >= 38) {
+                    completeReveal();
+                }
+            }
+
+            function completeReveal() {
+                if (isDateRevealed) return;
+                isDateRevealed = true;
+                scratchCanvas.style.opacity = '0';
+                scratchCanvas.style.pointerEvents = 'none';
+                scratchInstruction.textContent = 'Tuesday • Barat at 7:00 PM';
+                instantRevealBtn.style.display = 'none';
+                countdownStatus.textContent = 'Tuesday, 22nd December 2026 • 7:00 PM';
+                triggerFireworksShow();
+                showToast('Date Revealed: 22nd December 2026');
+            }
+
+            scratchCanvas.addEventListener('mousedown', (e) => { isDrawing = true; const p = getPointerPos(e); scratchAt(p.x, p.y); });
+            window.addEventListener('mousemove', (e) => { if (!isDrawing) return; const p = getPointerPos(e); scratchAt(p.x, p.y); });
+            window.addEventListener('mouseup', () => { isDrawing = false; });
+            scratchCanvas.addEventListener('touchstart', (e) => { isDrawing = true; const p = getPointerPos(e); scratchAt(p.x, p.y); }, { passive: true });
+            scratchCanvas.addEventListener('touchmove', (e) => { if (!isDrawing) return; const p = getPointerPos(e); scratchAt(p.x, p.y); }, { passive: true });
+            scratchCanvas.addEventListener('touchend', () => { isDrawing = false; });
+            instantRevealBtn.addEventListener('click', completeReveal);
+
+            initScratchCard();
+            window.addEventListener('resize', () => { if (!isDateRevealed) initScratchCard(); });
+
+            // 5. Countdown to December 22, 2026
+            const targetDate = new Date('2026-12-22T19:00:00+05:00').getTime();
+
+            function updateCountdown() {
+                const distance = targetDate - new Date().getTime();
+                if (distance <= 0) {
+                    ['cd-days', 'cd-hours', 'cd-minutes', 'cd-seconds'].forEach(id => document.getElementById(id).textContent = '00');
+                    return;
+                }
+                document.getElementById('cd-days').textContent = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+                document.getElementById('cd-minutes').textContent = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+                document.getElementById('cd-seconds').textContent = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // 6. Copy Location Link
+            document.getElementById('copy-location-btn').addEventListener('click', () => {
+                const mapUrl = 'https://maps.app.goo.gl/zhLRmjY8MstViVLp9';
+                const tempInput = document.createElement('input');
+                tempInput.value = mapUrl;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                tempInput.setSelectionRange(0, 99999);
+                try {
+                    document.execCommand('copy');
+                    showToast('Google Maps link copied');
+                } catch (err) {
+                    showToast(mapUrl);
+                }
+                document.body.removeChild(tempInput);
+            });
+
+            // 7. Download .ics Calendar Event
+            const downloadIcsBtn = document.getElementById('download-ics-btn');
+            if (downloadIcsBtn) {
+                downloadIcsBtn.addEventListener('click', () => {
+                    const icsContent = [
+                        'BEGIN:VCALENDAR',
+                        'VERSION:2.0',
+                        'PRODID:-//Zainab & Awais Wedding//EN',
+                        'BEGIN:VEVENT',
+                        'DTSTART:20261222T140000Z',
+                        'DTEND:20261222T180000Z',
+                        'SUMMARY:Barat Celebration - Zainab Javed & Awais Tariq Sohail',
+                        'DESCRIPTION:Barat Ceremony of Zainab Javed & Awais Tariq Sohail. Venue: https://maps.app.goo.gl/zhLRmjY8MstViVLp9',
+                        'LOCATION:https://maps.app.goo.gl/zhLRmjY8MstViVLp9',
+                        'END:VEVENT',
+                        'END:VCALENDAR'
+                    ].join('\r\n');
+
+                    const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = url;
+                    link.setAttribute('download', 'Zainab_Awais_Barat_22Dec2026.ics');
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(url);
+                    showToast('Calendar invite downloaded');
+                });
+            }
+
+            // 8. Scroll Reveal
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('active');
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+            // 9. Floating Opposite-Corner (Top-Right & Bottom-Left) Floral Garlands on White Cards
+            const cornerFloralSvg = `
+                <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                    <defs>
+                        <radialGradient id="trCrimson" cx="45%" cy="40%" r="60%">
+                            <stop offset="0%" stop-color="#a8282b" />
+                            <stop offset="65%" stop-color="#571b19" />
+                            <stop offset="100%" stop-color="#2b0807" />
+                        </radialGradient>
+                        <radialGradient id="trBlush" cx="50%" cy="50%" r="55%">
+                            <stop offset="0%" stop-color="#d46a6e" />
+                            <stop offset="100%" stop-color="#7c1d20" />
+                        </radialGradient>
+                        <linearGradient id="trSage" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#758a62" />
+                            <stop offset="100%" stop-color="#415236" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Flowing Botanical Leaves Hugging Outer Corner Edge -->
+                    <path d="M142 28 C114 16, 82 14, 58 20 C80 30, 110 34, 142 28 Z" fill="url(#trSage)" opacity="0.88"/>
+                    <path d="M132 18 C144 46, 146 78, 140 102 C130 80, 126 50, 132 18 Z" fill="url(#trSage)" opacity="0.88"/>
+                    <path d="M92 14 C70 4, 44 4, 26 10 C44 18, 68 20, 92 14 Z" fill="url(#trSage)" opacity="0.72"/>
+                    <path d="M146 68 C156 90, 156 116, 150 134 C142 116, 140 92, 146 68 Z" fill="url(#trSage)" opacity="0.72"/>
+                    <!-- Delicate Gold Stem Curve -->
+                    <path d="M18 10 Q96 8 138 22 Q152 64 150 142" stroke="#bf953f" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.82"/>
+                    <!-- Main Crimson Rose Perched Outside Corner -->
+                    <g transform="translate(128, 30)">
+                        <ellipse cx="0" cy="-14" rx="14" ry="18" fill="url(#trCrimson)"/>
+                        <ellipse cx="14" cy="-3" rx="18" ry="14" fill="url(#trCrimson)"/>
+                        <ellipse cx="8" cy="12" rx="15" ry="17" fill="url(#trBlush)"/>
+                        <ellipse cx="-11" cy="10" rx="17" ry="14" fill="url(#trCrimson)"/>
+                        <ellipse cx="-14" cy="-5" rx="18" ry="13" fill="url(#trBlush)"/>
+                        <circle cx="0" cy="0" r="11" fill="url(#trCrimson)"/>
+                        <path d="M-5 -2 C-2 -7, 5 -6, 6 -1 C7 4, 1 7, -3 5 C-6 2, -5 -3, -1 -3" stroke="#fcf6ba" stroke-width="1.1" fill="none" opacity="0.85"/>
+                    </g>
+                    <!-- Small Accent Rosebud Left along Top Edge -->
+                    <g transform="translate(84, 16) scale(0.56)">
+                        <circle cx="0" cy="0" r="17" fill="url(#trBlush)"/>
+                        <circle cx="-2" cy="-2" r="10" fill="url(#trCrimson)"/>
+                        <path d="M-4 -1 C-1 -5, 4 -4, 4 0" stroke="#e5c17b" stroke-width="1.2" fill="none"/>
+                    </g>
+                    <!-- Small Accent Rosebud Down along Right Edge -->
+                    <g transform="translate(144, 76) scale(0.56)">
+                        <circle cx="0" cy="0" r="17" fill="url(#trBlush)"/>
+                        <circle cx="2" cy="-2" r="10" fill="url(#trCrimson)"/>
+                        <path d="M-3 -2 C0 -5, 4 -3, 3 1" stroke="#e5c17b" stroke-width="1.2" fill="none"/>
+                    </g>
+                </svg>
+            `;
+
+            document.querySelectorAll('.hairline-card').forEach((card) => {
+                // Skip tiny countdown boxes so numbers stay clean
+                if (card.querySelector('[id^="cd-"]')) return;
+
+                // Remove any existing floral overlays before adding fresh ones
+                card.querySelectorAll('.floral-floating-corner, .floral-floating-tr, .floral-floating-bl').forEach(el => el.remove());
+
+                const topRightFloater = document.createElement('div');
+                topRightFloater.className = 'floral-floating-tr';
+                topRightFloater.innerHTML = cornerFloralSvg;
+                card.appendChild(topRightFloater);
+
+                const bottomLeftFloater = document.createElement('div');
+                bottomLeftFloater.className = 'floral-floating-bl';
+                bottomLeftFloater.innerHTML = cornerFloralSvg;
+                card.appendChild(bottomLeftFloater);
+            });
+        });
+    </script>
+</body>
+</html>
